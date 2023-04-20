@@ -5,13 +5,13 @@ Extension **Live editor for CSS, Less & Sass** *(Magic CSS)* for Google Chrome, 
     Reference: https://stackoverflow.com/questions/13808020/include-an-svg-hosted-on-github-in-markdown/16462143#16462143
 -->
 
-<img width="32" alt="Google Chrome Logo" src="extension/ui-images/logo-google-chrome.svg"> &nbsp; https://chrome.google.com/webstore/detail/ifhikkcafabcgolfjegfcgloomalapol
+<img width="32" alt="Google Chrome Logo" src="https://github.com/webextensions/live-css-editor/raw/main/extension/ui-images/logo-google-chrome.svg"> &nbsp; https://chrome.google.com/webstore/detail/ifhikkcafabcgolfjegfcgloomalapol
 
-<img width="32" alt="Microsoft Edge Logo" src="extension/ui-images/logo-microsoft-edge-chromium.svg"> &nbsp; https://microsoftedge.microsoft.com/addons/detail/live-editor-for-css-less/ahibbdhoijcafelmfepfpcmmdifchpdg
+<img width="32" alt="Microsoft Edge Logo" src="https://github.com/webextensions/live-css-editor/raw/main/extension/ui-images/logo-microsoft-edge-chromium.svg"> &nbsp; https://microsoftedge.microsoft.com/addons/detail/live-editor-for-css-less/ahibbdhoijcafelmfepfpcmmdifchpdg
 
-<img width="32" alt="Mozilla Firefox Logo" src="extension/ui-images/logo-firefox_edited.png"> &nbsp; https://addons.mozilla.org/firefox/addon/live-editor-for-css-less-sass/
+<img width="32" alt="Mozilla Firefox Logo" src="https://github.com/webextensions/live-css-editor/raw/main/extension/ui-images/logo-firefox_edited.png"> &nbsp; https://addons.mozilla.org/firefox/addon/live-editor-for-css-less-sass/
 
-<img width="32" alt="Opera Logo" src="extension/ui-images/logo-opera.svg"> &nbsp; https://addons.opera.com/extensions/details/live-editor-for-css-and-less-magic-css/
+<img width="32" alt="Opera Logo" src="https://github.com/webextensions/live-css-editor/raw/main/extension/ui-images/logo-opera.svg"> &nbsp; https://addons.opera.com/extensions/details/live-editor-for-css-and-less-magic-css/
 
 **Live preview of CSS/Less/Sass code changes. Auto-save file, autocomplete, convert Less/Sass to CSS, beautify, minify, CSS reloader, linter, ...**
 
